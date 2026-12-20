@@ -1,0 +1,108 @@
+{
+  "sources_en": "Spray doses: ICAR-AICRP on Maize and ICAR-Indian Institute of Maize Research (IIMR) disease pages. Fertilizer levels: Karnataka maize field trials (UAS Bangalore / ICAR records).",
+  "sources_kn": "ಸಿಂಪಡಣೆ ಪ್ರಮಾಣ: ICAR-AICRP ಮೆಕ್ಕೆಜೋಳ ಮತ್ತು ICAR-ಭಾರತೀಯ ಮೆಕ್ಕೆಜೋಳ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ (IIMR). ಗೊಬ್ಬರ ಪ್ರಮಾಣ: ಕರ್ನಾಟಕದ ಮೆಕ್ಕೆಜೋಳ ಕ್ಷೇತ್ರ ಪ್ರಯೋಗಗಳು (UAS ಬೆಂಗಳೂರು / ICAR).",
+  "fertilizer": {
+    "levels": {
+      "standard": {"N": 100, "P2O5": 50, "K2O": 25},
+      "higher": {"N": 150, "P2O5": 75, "K2O": 37.5}
+    },
+    "basis_en": "Standard level in Karnataka maize trials: 100 kg nitrogen (N), 50 kg phosphorus (P2O5) and 25 kg potash (K2O) per hectare. A higher level (150:75:37.5) gave slightly more yield in a trial in the northern transition zone of Karnataka. If you have a soil test report, follow that first.",
+    "basis_kn": "ಕರ್ನಾಟಕದ ಮೆಕ್ಕೆಜೋಳ ಪ್ರಯೋಗಗಳಲ್ಲಿ ಸಾಮಾನ್ಯ ಪ್ರಮಾಣ: ಒಂದು ಹೆಕ್ಟೇರ್‌ಗೆ 100 ಕೆ.ಜಿ. ಸಾರಜನಕ (N), 50 ಕೆ.ಜಿ. ರಂಜಕ (P2O5) ಮತ್ತು 25 ಕೆ.ಜಿ. ಪೊಟ್ಯಾಶ್ (K2O). ಕರ್ನಾಟಕದ ಉತ್ತರ ಪರಿವರ್ತನಾ ವಲಯದ ಒಂದು ಪ್ರಯೋಗದಲ್ಲಿ ಹೆಚ್ಚಿನ ಪ್ರಮಾಣ (150:75:37.5) ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಇಳುವರಿ ನೀಡಿತು. ನಿಮ್ಮ ಬಳಿ ಮಣ್ಣು ಪರೀಕ್ಷಾ ವರದಿ ಇದ್ದರೆ ಮೊದಲು ಅದನ್ನೇ ಅನುಸರಿಸಿ.",
+    "schedule_en": "At sowing: half of the nitrogen, all of the phosphorus and all of the potash. About 30 days after sowing: the remaining half of the nitrogen (top dressing).",
+    "schedule_kn": "ಬಿತ್ತನೆ ಸಮಯದಲ್ಲಿ: ಅರ್ಧ ಸಾರಜನಕ, ಪೂರ್ತಿ ರಂಜಕ ಮತ್ತು ಪೂರ್ತಿ ಪೊಟ್ಯಾಶ್. ಬಿತ್ತನೆಯಾದ ಸುಮಾರು 30 ದಿನಗಳ ನಂತರ: ಉಳಿದ ಅರ್ಧ ಸಾರಜನಕ (ಮೇಲುಗೊಬ್ಬರ).",
+    "note_en": "Do not give more nitrogen than recommended. If your crop is already more than 30 days old, ask your KVK how to adjust the schedule.",
+    "note_kn": "ಶಿಫಾರಸು ಮಾಡಿದ್ದಕ್ಕಿಂತ ಹೆಚ್ಚು ಸಾರಜನಕ ಕೊಡಬೇಡಿ. ನಿಮ್ಮ ಬೆಳೆ ಈಗಾಗಲೇ 30 ದಿನಕ್ಕಿಂತ ಹಳೆಯದಾಗಿದ್ದರೆ, ವೇಳಾಪಟ್ಟಿ ಹೇಗೆ ಬದಲಿಸಬೇಕು ಎಂದು ನಿಮ್ಮ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರವನ್ನು (KVK) ಕೇಳಿ."
+  },
+  "safety_en": [
+    "Read the label on the pack. Follow its dose and the waiting period before harvest.",
+    "Buy only from a licensed pesticide dealer.",
+    "Wear gloves, a face mask and full-sleeve clothes while mixing and spraying.",
+    "Spray in the morning or evening. Do not spray in strong wind or when rain is expected.",
+    "Do not eat, drink or smoke while spraying. Keep children and animals away.",
+    "Wash your hands and face with soap after spraying. Do not throw leftover mixture into a well, pond or stream.",
+    "Do not mix different chemicals together unless the label says you can."
+  ],
+  "safety_kn": [
+    "ಪ್ಯಾಕ್ ಮೇಲಿನ ಲೇಬಲ್ ಓದಿ. ಅದರಲ್ಲಿರುವ ಪ್ರಮಾಣ ಮತ್ತು ಕೊಯ್ಲಿಗೆ ಮೊದಲಿನ ಕಾಯುವ ಅವಧಿಯನ್ನು ಅನುಸರಿಸಿ.",
+    "ಪರವಾನಗಿ ಹೊಂದಿದ ಕೀಟನಾಶಕ ಅಂಗಡಿಯಿಂದ ಮಾತ್ರ ಖರೀದಿಸಿ.",
+    "ಮಿಶ್ರಣ ಮಾಡುವಾಗ ಮತ್ತು ಸಿಂಪಡಿಸುವಾಗ ಕೈಗವಸು, ಮುಖಗವಸು ಮತ್ತು ಪೂರ್ಣ ತೋಳಿನ ಬಟ್ಟೆ ಧರಿಸಿ.",
+    "ಬೆಳಿಗ್ಗೆ ಅಥವಾ ಸಂಜೆ ಸಿಂಪಡಿಸಿ. ಜೋರಾದ ಗಾಳಿ ಇದ್ದಾಗ ಅಥವಾ ಮಳೆ ಬರುವ ಸಾಧ್ಯತೆ ಇದ್ದಾಗ ಸಿಂಪಡಿಸಬೇಡಿ.",
+    "ಸಿಂಪಡಿಸುವಾಗ ತಿನ್ನಬೇಡಿ, ಕುಡಿಯಬೇಡಿ, ಧೂಮಪಾನ ಮಾಡಬೇಡಿ. ಮಕ್ಕಳು ಮತ್ತು ಜಾನುವಾರುಗಳನ್ನು ದೂರ ಇಡಿ.",
+    "ಸಿಂಪಡಿಸಿದ ನಂತರ ಸಾಬೂನಿನಿಂದ ಕೈ ಮತ್ತು ಮುಖ ತೊಳೆಯಿರಿ. ಉಳಿದ ಮಿಶ್ರಣವನ್ನು ಬಾವಿ, ಕೆರೆ ಅಥವಾ ಹಳ್ಳಕ್ಕೆ ಚೆಲ್ಲಬೇಡಿ.",
+    "ಲೇಬಲ್‌ನಲ್ಲಿ ಹೇಳದ ಹೊರತು ಬೇರೆ ಬೇರೆ ರಾಸಾಯನಿಕಗಳನ್ನು ಒಟ್ಟಿಗೆ ಬೆರೆಸಬೇಡಿ."
+  ],
+  "diseases": {
+    "Common_Rust": {
+      "options": [
+        {
+          "name_en": "Mancozeb 75% WP",
+          "name_kn": "ಮ್ಯಾಂಕೋಜೆಬ್ 75% WP",
+          "lo": 2.0, "hi": 2.0, "unit": "g",
+          "when_en": "2 sprays, 10 days apart. Start when the first rust pustules appear.",
+          "when_kn": "10 ದಿನಗಳ ಅಂತರದಲ್ಲಿ 2 ಬಾರಿ. ಮೊದಲ ತುಕ್ಕಿನ ಉಬ್ಬುಗಳು ಕಾಣಿಸಿದಾಗ ಆರಂಭಿಸಿ."
+        },
+        {
+          "name_en": "Hexaconazole 5% EC",
+          "name_kn": "ಹೆಕ್ಸಾಕೋನಜೋಲ್ 5% EC",
+          "lo": 1.0, "hi": 1.0, "unit": "ml",
+          "when_en": "1 spray at 35 to 50 days after sowing.",
+          "when_kn": "ಬಿತ್ತನೆಯಾದ 35 ರಿಂದ 50 ದಿನಗಳ ನಡುವೆ 1 ಬಾರಿ."
+        },
+        {
+          "name_en": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+          "name_kn": "ಅಜೋಕ್ಸಿಸ್ಟ್ರೋಬಿನ್ 18.2% + ಡೈಫೆನೋಕೋನಜೋಲ್ 11.4% SC",
+          "lo": 1.0, "hi": 1.0, "unit": "ml",
+          "when_en": "1 spray at 35 to 50 days after sowing.",
+          "when_kn": "ಬಿತ್ತನೆಯಾದ 35 ರಿಂದ 50 ದಿನಗಳ ನಡುವೆ 1 ಬಾರಿ."
+        }
+      ],
+      "note_en": "Choose one of the options. Do not use all three.",
+      "note_kn": "ಈ ಆಯ್ಕೆಗಳಲ್ಲಿ ಒಂದನ್ನು ಮಾತ್ರ ಆರಿಸಿ. ಮೂರನ್ನೂ ಬಳಸಬೇಡಿ."
+    },
+    "Northern_Leaf_Blight": {
+      "options": [
+        {
+          "name_en": "Mancozeb 75% WP",
+          "name_kn": "ಮ್ಯಾಂಕೋಜೆಬ್ 75% WP",
+          "lo": 2.5, "hi": 2.5, "unit": "g",
+          "when_en": "Spray as soon as symptoms appear. Repeat after 15 days (2 sprays).",
+          "when_kn": "ಲಕ್ಷಣ ಕಾಣಿಸಿದ ತಕ್ಷಣ ಸಿಂಪಡಿಸಿ. 15 ದಿನಗಳ ನಂತರ ಮತ್ತೊಮ್ಮೆ ಸಿಂಪಡಿಸಿ (ಒಟ್ಟು 2 ಬಾರಿ)."
+        },
+        {
+          "name_en": "Hexaconazole 5% EC",
+          "name_kn": "ಹೆಕ್ಸಾಕೋನಜೋಲ್ 5% EC",
+          "lo": 1.0, "hi": 1.0, "unit": "ml",
+          "when_en": "Spray as soon as symptoms appear. Repeat after 15 days (2 sprays).",
+          "when_kn": "ಲಕ್ಷಣ ಕಾಣಿಸಿದ ತಕ್ಷಣ ಸಿಂಪಡಿಸಿ. 15 ದಿನಗಳ ನಂತರ ಮತ್ತೊಮ್ಮೆ ಸಿಂಪಡಿಸಿ (ಒಟ್ಟು 2 ಬಾರಿ)."
+        },
+        {
+          "name_en": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+          "name_kn": "ಅಜೋಕ್ಸಿಸ್ಟ್ರೋಬಿನ್ 18.2% + ಡೈಫೆನೋಕೋನಜೋಲ್ 11.4% SC",
+          "lo": 1.0, "hi": 1.0, "unit": "ml",
+          "when_en": "Spray as soon as symptoms appear. Repeat after 15 days (2 sprays).",
+          "when_kn": "ಲಕ್ಷಣ ಕಾಣಿಸಿದ ತಕ್ಷಣ ಸಿಂಪಡಿಸಿ. 15 ದಿನಗಳ ನಂತರ ಮತ್ತೊಮ್ಮೆ ಸಿಂಪಡಿಸಿ (ಒಟ್ಟು 2 ಬಾರಿ)."
+        }
+      ],
+      "note_en": "Choose one of the options. Do not use all three.",
+      "note_kn": "ಈ ಆಯ್ಕೆಗಳಲ್ಲಿ ಒಂದನ್ನು ಮಾತ್ರ ಆರಿಸಿ. ಮೂರನ್ನೂ ಬಳಸಬೇಡಿ."
+    },
+    "Gray_Leaf_Spot": {
+      "options": [
+        {
+          "name_en": "Mancozeb 75% WP",
+          "name_kn": "ಮ್ಯಾಂಕೋಜೆಬ್ 75% WP",
+          "lo": 2.0, "hi": 2.5, "unit": "g",
+          "when_en": "Spray when the spots first appear. If the disease continues, spray again after 10 to 15 days.",
+          "when_kn": "ಚುಕ್ಕೆಗಳು ಮೊದಲು ಕಾಣಿಸಿದಾಗ ಸಿಂಪಡಿಸಿ. ರೋಗ ಮುಂದುವರಿದರೆ 10 ರಿಂದ 15 ದಿನಗಳ ನಂತರ ಮತ್ತೊಮ್ಮೆ ಸಿಂಪಡಿಸಿ."
+        }
+      ],
+      "note_en": "Important: the sources checked give this dose for maize leaf blights and rust, not for gray leaf spot in particular. Ask your nearest KVK before spraying for gray leaf spot.",
+      "note_kn": "ಮುಖ್ಯ: ಪರಿಶೀಲಿಸಿದ ಮೂಲಗಳಲ್ಲಿ ಈ ಪ್ರಮಾಣವು ಮೆಕ್ಕೆಜೋಳದ ಎಲೆ ಅಂಗಮಾರಿ ಮತ್ತು ತುಕ್ಕು ರೋಗಕ್ಕೆ ಇದೆ, ಬೂದು ಎಲೆ ಚುಕ್ಕೆ ರೋಗಕ್ಕೆ ನಿರ್ದಿಷ್ಟವಾಗಿ ಅಲ್ಲ. ಬೂದು ಎಲೆ ಚುಕ್ಕೆ ರೋಗಕ್ಕೆ ಸಿಂಪಡಿಸುವ ಮೊದಲು ನಿಮ್ಮ ಹತ್ತಿರದ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರವನ್ನು (KVK) ಕೇಳಿ."
+    },
+    "Healthy": {
+      "options": [],
+      "note_en": "No spray is needed. Do not spray fungicide on healthy plants.",
+      "note_kn": "ಸಿಂಪಡಣೆ ಅಗತ್ಯವಿಲ್ಲ. ಆರೋಗ್ಯವಾಗಿರುವ ಗಿಡಗಳಿಗೆ ಶಿಲೀಂಧ್ರನಾಶಕ ಸಿಂಪಡಿಸಬೇಡಿ."
+    }
+  }
+}

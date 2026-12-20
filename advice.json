@@ -1,0 +1,68 @@
+{
+  "Common_Rust": {
+    "name_en": "Common Rust",
+    "name_kn": "ಸಾಮಾನ್ಯ ತುಕ್ಕು ರೋಗ",
+    "symptoms_en": "Orange-brown, powdery pustules on both sides of the leaf.",
+    "symptoms_kn": "ಎಲೆಯ ಎರಡೂ ಬದಿಗಳಲ್ಲಿ ಕಿತ್ತಳೆ-ಕಂದು ಬಣ್ಣದ ಪುಡಿಯಂತಹ ಗುಳ್ಳೆಗಳು ಕಾಣಿಸುತ್ತವೆ.",
+    "precautions_en": [
+      "Check 20 plants across the field to see how far it has spread.",
+      "If the upper leaves are affected, spray a registered fungicide (for example mancozeb) as per the label.",
+      "Next season, choose tolerant hybrids and avoid very dense sowing."
+    ],
+    "precautions_kn": [
+      "ಹೊಲದ ವಿವಿಧ ಭಾಗಗಳಲ್ಲಿ 20 ಗಿಡಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ, ರೋಗ ಎಷ್ಟು ಹರಡಿದೆ ನೋಡಿ.",
+      "ಮೇಲಿನ ಎಲೆಗಳಿಗೆ ರೋಗ ಬಂದಿದ್ದರೆ ಲೇಬಲ್ ಪ್ರಕಾರ ನೋಂದಾಯಿತ ಶಿಲೀಂಧ್ರನಾಶಕ (ಉದಾ: ಮ್ಯಾಂಕೊಜೆಬ್) ಸಿಂಪಡಿಸಿ.",
+      "ಮುಂದಿನ ಬೆಳೆಗೆ ರೋಗ ಸಹಿಷ್ಣು ತಳಿ ಆರಿಸಿ ಮತ್ತು ಅತಿ ದಟ್ಟವಾಗಿ ಬಿತ್ತಬೇಡಿ."
+    ]
+  },
+  "Northern_Leaf_Blight": {
+    "name_en": "Northern Leaf Blight",
+    "name_kn": "ಉತ್ತರ ಎಲೆ ಅಂಗಮಾರಿ",
+    "symptoms_en": "Long, cigar-shaped grey-brown lesions on the leaves.",
+    "symptoms_kn": "ಎಲೆಗಳ ಮೇಲೆ ಉದ್ದನೆಯ, ಸಿಗಾರ್ ಆಕಾರದ ಬೂದು-ಕಂದು ಮಚ್ಚೆಗಳು ಕಾಣಿಸುತ್ತವೆ.",
+    "precautions_en": [
+      "Each week, check whether lesions are reaching the leaves near the cob.",
+      "If it is increasing, spray a registered fungicide as per the label.",
+      "After harvest, plough crop residue into the soil and rotate with a non-cereal crop."
+    ],
+    "precautions_kn": [
+      "ತೆನೆಯ ಬಳಿಯ ಎಲೆಗಳಿಗೆ ಮಚ್ಚೆ ಹರಡುತ್ತಿದೆಯೇ ಎಂದು ವಾರಕ್ಕೊಮ್ಮೆ ಗಮನಿಸಿ.",
+      "ರೋಗ ಹೆಚ್ಚಾಗುತ್ತಿದ್ದರೆ ಲೇಬಲ್ ಪ್ರಕಾರ ನೋಂದಾಯಿತ ಶಿಲೀಂಧ್ರನಾಶಕ ಸಿಂಪಡಿಸಿ.",
+      "ಕೊಯ್ಲಿನ ನಂತರ ಬೆಳೆ ಅವಶೇಷಗಳನ್ನು ಮಣ್ಣಿನಲ್ಲಿ ಉಳುಮೆ ಮಾಡಿ, ಧಾನ್ಯೇತರ ಬೆಳೆಯೊಂದಿಗೆ ಬೆಳೆ ಪರ್ಯಾಯ ಮಾಡಿ."
+    ]
+  },
+  "Gray_Leaf_Spot": {
+    "name_en": "Gray Leaf Spot",
+    "name_kn": "ಬೂದು ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+    "symptoms_en": "Narrow, rectangular grey-tan spots that stay between the leaf veins.",
+    "symptoms_kn": "ಎಲೆಯ ನರಗಳ ನಡುವೆ ಕಿರಿದಾದ, ಆಯತಾಕಾರದ ಬೂದು-ಕಂದು ಚುಕ್ಕೆಗಳು ಕಾಣಿಸುತ್ತವೆ.",
+    "precautions_en": [
+      "Check whether spots are moving up from the lower leaves.",
+      "Avoid evening irrigation and long periods of wet leaves.",
+      "If severe, spray a registered fungicide as per the label, and rotate crops next season."
+    ],
+    "precautions_kn": [
+      "ಕೆಳಗಿನ ಎಲೆಗಳಿಂದ ಮೇಲಕ್ಕೆ ಚುಕ್ಕೆಗಳು ಹರಡುತ್ತಿವೆಯೇ ಎಂದು ಪರೀಕ್ಷಿಸಿ.",
+      "ಸಂಜೆ ನೀರಾವರಿ ಮತ್ತು ಎಲೆಗಳು ಹೆಚ್ಚು ಹೊತ್ತು ಒದ್ದೆಯಾಗಿರುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+      "ರೋಗ ತೀವ್ರವಾಗಿದ್ದರೆ ಲೇಬಲ್ ಪ್ರಕಾರ ನೋಂದಾಯಿತ ಶಿಲೀಂಧ್ರನಾಶಕ ಸಿಂಪಡಿಸಿ; ಮುಂದಿನ ಬೆಳೆಗೆ ಬೆಳೆ ಪರ್ಯಾಯ ಮಾಡಿ."
+    ]
+  },
+  "Healthy": {
+    "name_en": "Healthy leaf",
+    "name_kn": "ಆರೋಗ್ಯಕರ ಎಲೆ",
+    "symptoms_en": "No sign of disease on this leaf.",
+    "symptoms_kn": "ಈ ಎಲೆಯಲ್ಲಿ ರೋಗದ ಲಕ್ಷಣಗಳು ಕಾಣಿಸುತ್ತಿಲ್ಲ.",
+    "precautions_en": [
+      "Keep checking the field once a week.",
+      "Apply balanced fertiliser and keep water from standing in the field.",
+      "Use clean, disease-free seed in the next season."
+    ],
+    "precautions_kn": [
+      "ವಾರಕ್ಕೊಮ್ಮೆ ಹೊಲವನ್ನು ಪರೀಕ್ಷಿಸುತ್ತಿರಿ.",
+      "ಸಮತೋಲಿತ ಗೊಬ್ಬರ ನೀಡಿ ಮತ್ತು ಹೊಲದಲ್ಲಿ ನೀರು ನಿಲ್ಲದಂತೆ ನೋಡಿಕೊಳ್ಳಿ.",
+      "ಮುಂದಿನ ಬೆಳೆಗೆ ಶುದ್ಧ, ರೋಗರಹಿತ ಬೀಜ ಬಳಸಿ."
+    ]
+  },
+  "disclaimer_en": "Consult your nearest KVK (Krishi Vigyan Kendra) before spraying any chemical.",
+  "disclaimer_kn": "ಯಾವುದೇ ರಾಸಾಯನಿಕ ಸಿಂಪಡಿಸುವ ಮೊದಲು ಹತ್ತಿರದ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ (KVK) ಸಲಹೆ ಪಡೆಯಿರಿ."
+}
